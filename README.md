@@ -4,6 +4,10 @@
 
 [Visitar MeetAndGig](https://meetandgig.com)
 
+![Captura local de la página Cómo funciona de MeetAndGig](assets/meetandgig-how-it-works.png)
+
+*Vista local del frontend, sin conexión al backend. / Local frontend view, captured without a backend connection.*
+
 > Este repositorio presenta el producto y su arquitectura a nivel general. El código fuente permanece privado.
 
 ## Producto
@@ -117,3 +121,4 @@ pnpm --filter @meetandgig/api test
 **API and data:** NestJS, Prisma, PostgreSQL  
 **Real-time and jobs:** Socket.IO, BullMQ, Redis  
 **Media and integrations:** MediaMTX, Cloudinary, Flow, Zoom, Google OAuth, Resend
+
